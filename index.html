@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Karan Ray · AI & ML Engineer</title>
+  <meta name="description" content="Karan Ray — MSc Artificial Intelligence student at National College of Ireland, Dublin. Machine learning, computer vision, LLM agents and software engineering." />
+  <meta property="og:title" content="Karan Ray · AI & ML Engineer" />
+  <meta property="og:description" content="MSc AI student in Dublin building ML, computer-vision and LLM-powered products." />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23c6f36b'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='30' fill='%230d0f12'>KR</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // apply saved theme before paint
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#top" class="brand" aria-label="Karan Ray — home"><span class="brand__mark">KR</span><span class="brand__name">Karan Ray</span></a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#profiles">Profiles</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light / dark theme"><i class="fa-solid fa-circle-half-stroke"></i></button>
+        <a class="btn btn--sm btn--primary hide-sm" href="assets/Karan_Ray_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <p class="status"><span class="dot"></span> Open to Summer 2027 internships &amp; part-time roles · Dublin</p>
+          <h1>Hi, I'm Karan.<br /><span class="grad">I build intelligent systems</span> that see, predict and reason.</h1>
+          <p class="lead">MSc Artificial Intelligence student at <strong>National College of Ireland</strong>, with a BTech in CSE (AI &amp; ML). I work across machine learning, computer vision, LLM agents and the software that ships them.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="assets/Karan_Ray_Resume.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i> Download resume</a>
+            <a class="btn btn--ghost" href="#projects">See my work <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <ul class="socials" data-socials="hero" aria-label="Social profiles"></ul>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="portrait">
+            <img src="assets/profile.jpg" alt="Portrait of Karan Ray" width="460" height="460" />
+            <div class="chip chip--a"><i class="fa-solid fa-brain"></i> ML · CV · LLMs</div>
+            <div class="chip chip--b"><i class="fa-solid fa-location-dot"></i> Dublin, Ireland</div>
+            <div class="chip chip--c mono">&gt; python train.py<span class="caret">_</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="stats reveal">
+          <li><b data-count="5">0</b><span>Internships &amp; research roles</span></li>
+          <li><b data-count="200" data-suffix="+">0</b><span>LeetCode problems solved</span></li>
+          <li><b data-count="8" data-suffix="K+">0</b><span>LinkedIn followers</span></li>
+          <li><b data-count="19">0</b><span>Salesforce superbadges</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="section__head reveal">
+          <span class="eyebrow">01 · About</span>
+          <h2>From Dehradun to Dublin, one model at a time.</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__body reveal">
+            <p>I'm an MSc Artificial Intelligence student at the National College of Ireland in Dublin. Before that I completed a BTech in Computer Science &amp; Engineering (Honours, AI &amp; ML) at Graphic Era Hill University, finishing with a CGPA of 8.01 and a 9.06 in my final semester.</p>
+            <p>I like taking a model off the notebook and turning it into something people actually use: a café dashboard that watches tables through existing CCTV, a purchase-intent engine that scores shoppers live after three clicks, or an agent that reads a stack of sources and writes a cited brief.</p>
+            <p>Along the way I've worked as an AI/ML intern, a junior researcher and a Salesforce developer intern, and I write about AI and computer vision for an audience of 8K+ on LinkedIn. Outside of code you'll find me hiking, travelling with a camera, or on a basketball court.</p>
+          </div>
+          <aside class="card facts reveal">
+            <img class="facts__avatar" src="assets/profile-2.png" alt="" width="72" height="72" />
+            <dl>
+              <div><dt>Currently</dt><dd>MSc AI · NCI Dublin</dd></div>
+              <div><dt>Focus</dt><dd>ML, Computer Vision, LLM Agents</dd></div>
+              <div><dt>Based in</dt><dd>Dublin 1, Ireland</dd></div>
+              <div><dt>Available</dt><dd>Full-time Jun–Sep 2027 · up to 20 h/wk in term · graduate roles from Dec 2027</dd></div>
+              <div><dt>Work rights</dt><dd>Stamp 2 now; Stamp 1G (2 yrs, no sponsorship needed) after Nov 2027</dd></div>
+              <div><dt>Languages</dt><dd>English, Hindi, Punjabi, Marathi, Spanish</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">02 · Experience</span>
+          <h2>Internships &amp; research</h2>
+        </div>
+        <ol class="timeline">
+          <li class="tl reveal">
+            <div class="tl__meta"><span class="tl__date">Mar 2026 – Apr 2026</span><span class="tag">Research</span></div>
+            <h3>Junior Researcher <span class="at">@ GudSky Research Foundation</span></h3>
+            <ul>
+              <li>Designed relational PostgreSQL schemas and optimised queries for an Indian Railways transit portal: train profiles, live schedules, platform allocation and multi-node routing.</li>
+              <li>Developed route-mapping algorithms to compute optimal paths, resolve schedule conflicts and process high-volume operational updates.</li>
+              <li>Profiled runtime and benchmark data to find CPU and memory bottlenecks; wrote API specs and technical docs for the team.</li>
+            </ul>
+            <div class="pills"><span>PostgreSQL</span><span>Algorithms</span><span>Profiling</span><span>API design</span></div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__meta"><span class="tl__date">Sep 2025 – Dec 2025</span><span class="tag">AI / ML</span></div>
+            <h3>AI &amp; Machine Learning Intern <span class="at">@ Shentinelix Sphere Pvt. Ltd.</span></h3>
+            <ul>
+              <li>Three-month internship in the AI/ML team covering data analysis, machine-learning fundamentals and model development.</li>
+              <li>Applied AI-driven problem solving to team tasks and contributed insights to ongoing model work.</li>
+            </ul>
+            <div class="pills"><span>Python</span><span>scikit-learn</span><span>Data analysis</span></div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__meta"><span class="tl__date">Sep 2025 – Mar 2026</span><span class="tag">AI / Content</span></div>
+            <h3>AI Content Creator Intern <span class="at">@ GudSky Research Foundation</span></h3>
+            <ul>
+              <li>Researched technical AI topics and produced presentations, educational material and video-based learning content.</li>
+              <li>Contributed to coding and testing tasks and supported the organisation's digital initiatives.</li>
+            </ul>
+            <div class="pills"><span>Technical writing</span><span>AI research</span></div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__meta"><span class="tl__date">May 2025 – Jul 2025</span><span class="tag">Software</span></div>
+            <h3>Salesforce Developer Intern <span class="at">@ SmartBridge (virtual)</span></h3>
+            <ul>
+              <li>Built Apex and Lightning Web Components solutions in an 8-week programme; completed the Apex Specialist and Object Relationships superbadges.</li>
+              <li>Designed automation with Flows, data models, validation rules, access control and MFA.</li>
+              <li>Reached Trailhead <strong>Ranger</strong> rank (109 badges, 19 superbadges); used Agentforce and Salesforce CLI.</li>
+            </ul>
+            <div class="pills"><span>Apex</span><span>LWC</span><span>Flows</span><span>Agentforce</span></div>
+          </li>
+          <li class="tl reveal">
+            <div class="tl__meta"><span class="tl__date">Jun 2025 – Jul 2025</span><span class="tag">AI / ML</span></div>
+            <h3>AI/ML Intern <span class="at">@ InternPro</span></h3>
+            <ul>
+              <li>Supported internal IT operations and system maintenance, troubleshooting issues as they arose.</li>
+              <li>Helped improve digital workflows, met every project deadline and received a Letter of Recommendation.</li>
+            </ul>
+            <div class="pills"><span>Operations</span><span>Automation</span></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <span class="eyebrow">03 · Projects</span>
+            <h2>Things I've built</h2>
+          </div>
+          <div class="filters" role="tablist" aria-label="Filter projects">
+            <button class="filter is-active" data-filter="all">All</button>
+            <button class="filter" data-filter="ml">ML / Data</button>
+            <button class="filter" data-filter="cv">Computer Vision</button>
+            <button class="filter" data-filter="llm">LLMs &amp; Agents</button>
+            <button class="filter" data-filter="web">Full-stack &amp; Cloud</button>
+          </div>
+        </div>
+
+        <div class="projects" id="projectGrid">
+          <article class="project project--feature reveal" data-cat="cv ml web">
+            <div class="project__top"><span class="badge">Featured · 2026</span><i class="fa-solid fa-chair project__icon"></i></div>
+            <h3>TableSense</h3>
+            <p>Computer-vision table monitoring for cafés and restaurants using the CCTV they already have. Tables go green / red / yellow (free, seated, needs clearing), with wait-time estimates for hosts, staff push alerts and a weekly peak-hours &amp; staffing report for owners.</p>
+            <ul class="project__points">
+              <li>YOLO + ByteTrack detection with table zones and a state machine</li>
+              <li>Web app: live floor, alerts, insights heatmaps, RTSP camera setup</li>
+              <li>158 tests running in GitHub CI on every push</li>
+            </ul>
+            <div class="pills"><span>Python</span><span>YOLO</span><span>ByteTrack</span><span>OpenCV</span><span>CI</span></div>
+            <a class="project__link" href="https://github.com/KaranRay1/tablesense" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+
+          <article class="project project--feature reveal" data-cat="ml web">
+            <div class="project__top"><span class="badge">MSc coursework · 2026</span><i class="fa-solid fa-cart-shopping project__icon"></i></div>
+            <h3>Purchase Intent Engine</h3>
+            <p>Predicts whether a shopping session ends in a purchase from only its first 3, 5 or 10 events on the REES46 dataset. Compares logistic regression, random forest, LightGBM, MLP, TabNet and a GRU, with SHAP explanations, then ships it as a live store, REST API and MLOps stack.</p>
+            <ul class="project__points">
+              <li>Strict leakage rules, chronological splits, bootstrap &amp; McNemar tests</li>
+              <li>MLflow registry, drift monitoring, champion/challenger retraining</li>
+              <li>Docker stack with Prometheus &amp; Grafana</li>
+            </ul>
+            <div class="pills"><span>LightGBM</span><span>PyTorch</span><span>SHAP</span><span>MLflow</span><span>Docker</span></div>
+            <a class="project__link" href="https://github.com/KaranRay1/Purchase-Intent" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+
+          <article class="project reveal" data-cat="llm">
+            <div class="project__top"><span class="badge">2026</span><i class="fa-solid fa-book-open-reader project__icon"></i></div>
+            <h3>Research Digest Agent</h3>
+            <p>Autonomous agent that ingests URLs and local files, extracts evidence-backed claims with Gemini, de-duplicates overlapping insights and writes a cited, themed brief in Markdown, text and JSON.</p>
+            <div class="pills"><span>Python</span><span>Gemini</span><span>LiteLLM</span><span>Pydantic</span></div>
+            <a class="project__link" href="https://github.com/KaranRay1/Research-Digest-Agent" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+
+          <article class="project reveal" data-cat="web llm cv">
+            <div class="project__top"><span class="badge">2026</span><i class="fa-solid fa-traffic-light project__icon"></i></div>
+            <h3>AutoFINE · Smart E-Ticketing</h3>
+            <p>E-challan platform for traffic enforcement: ALPR-based violation detection, admin and owner portals, Razorpay payments, hotspot analytics and Gemini-powered insights.</p>
+            <div class="pills"><span>Flask</span><span>SQLAlchemy</span><span>OCR</span><span>Gemini</span></div>
+            <a class="project__link" href="https://github.com/KaranRay1/AutoFINE-Smart-E-Ticketing-User-Management-Portal" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+
+          <article class="project reveal" data-cat="ml llm web">
+            <div class="project__top"><span class="badge">Team of 4 · 2025</span><i class="fa-solid fa-code project__icon"></i></div>
+            <h3>ML-Based Code Optimizer</h3>
+            <p>Flask app that tokenises C code, builds and visualises the AST, applies constant folding and dead-code elimination, classifies inefficient blocks (RF, SVM, DT, LSTM) and adds Gemini suggestions.</p>
+            <div class="pills"><span>Flask</span><span>scikit-learn</span><span>LSTM</span><span>Compilers</span></div>
+            <a class="project__link" href="https://github.com/KaranRay1/Machine-Learning-Based-Code-Optimizer" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+
+          <article class="project reveal" data-cat="cv ml">
+            <div class="project__top"><span class="badge">2025</span><i class="fa-solid fa-face-smile project__icon"></i></div>
+            <h3>Facial Emotion Recognition</h3>
+            <p>Real-time app that classifies emotion, age and gender from a live camera feed with a VGG16 backbone, plus an animated emote that mirrors your expression.</p>
+            <div class="pills"><span>TensorFlow</span><span>VGG16</span><span>OpenCV</span></div>
+            <a class="project__link" href="https://github.com/KaranRay1/Facial-Emotion-Recognition-App" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+
+          <article class="project reveal" data-cat="web">
+            <div class="project__top"><span class="badge">2025</span><i class="fa-brands fa-aws project__icon"></i></div>
+            <h3>EC2 Instance Launcher</h3>
+            <p>React + TypeScript form backed by a Node.js service that launches AWS EC2 VMs through the AWS SDK, auto-installs Apache via user-data and returns the public IP.</p>
+            <div class="pills"><span>React</span><span>TypeScript</span><span>Node.js</span><span>AWS</span></div>
+            <a class="project__link" href="https://github.com/KaranRay1/EC2-Virtual-Machine" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+
+          <article class="project reveal" data-cat="llm">
+            <div class="project__top"><span class="badge">2025</span><i class="fa-solid fa-cloud-sun project__icon"></i></div>
+            <h3>AI Weather-Report Agent</h3>
+            <p>Generative-AI automation agent in n8n that emails personalised weather updates, remembers user preferences and keeps history using external APIs.</p>
+            <div class="pills"><span>n8n</span><span>AI Agents</span><span>APIs</span></div>
+          </article>
+
+          <article class="project reveal" data-cat="cv ml">
+            <div class="project__top"><span class="badge">2025</span><i class="fa-solid fa-pen-nib project__icon"></i></div>
+            <h3>Handwritten Digit Recognition</h3>
+            <p>CNN trained on MNIST with TensorFlow/Keras, with preprocessing, visualisation, evaluation and OpenCV input handling.</p>
+            <div class="pills"><span>Keras</span><span>CNN</span><span>OpenCV</span></div>
+            <a class="project__link" href="https://github.com/KaranRay1/Handwritten-Digit-Recogination" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+
+          <article class="project reveal" data-cat="ml">
+            <div class="project__top"><span class="badge">2025</span><i class="fa-solid fa-house-crack project__icon"></i></div>
+            <h3>Earthquake Prediction</h3>
+            <p>Predicts earthquake count and magnitude with linear regression, decision-tree regression and KNN, with exploratory analysis and visualised predictions.</p>
+            <div class="pills"><span>Pandas</span><span>Regression</span><span>KNN</span></div>
+            <a class="project__link" href="https://github.com/KaranRay1/EARTHQUAKE-PREDICTION" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+
+          <article class="project reveal" data-cat="ml">
+            <div class="project__top"><span class="badge">2025</span><i class="fa-solid fa-seedling project__icon"></i></div>
+            <h3>Soil Moisture Forecasting</h3>
+            <p>Regression models forecasting soil moisture from environmental factors to support smarter irrigation and water management.</p>
+            <div class="pills"><span>Feature engineering</span><span>Regression</span></div>
+            <a class="project__link" href="https://github.com/KaranRay1/Soil-Moisture-Forecasting-" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View code</a>
+          </article>
+        </div>
+
+        <p class="more reveal"><a class="btn btn--ghost" href="https://github.com/KaranRay1?tab=repositories" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> All repositories on GitHub</a></p>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">04 · Skills</span>
+          <h2>Toolbox</h2>
+        </div>
+        <div class="skills">
+          <div class="card skill reveal">
+            <h3><i class="fa-solid fa-terminal"></i> Languages</h3>
+            <div class="pills"><span>Python</span><span>SQL</span><span>C / C++</span><span>Java</span><span>TypeScript</span><span>JavaScript</span><span>R</span></div>
+          </div>
+          <div class="card skill reveal">
+            <h3><i class="fa-solid fa-diagram-project"></i> Machine &amp; Deep Learning</h3>
+            <div class="pills"><span>scikit-learn</span><span>TensorFlow</span><span>Keras</span><span>PyTorch</span><span>LightGBM</span><span>CNN / LSTM / GRU</span><span>SHAP</span><span>Model evaluation</span></div>
+          </div>
+          <div class="card skill reveal">
+            <h3><i class="fa-solid fa-eye"></i> Computer Vision</h3>
+            <div class="pills"><span>OpenCV</span><span>YOLO</span><span>ByteTrack</span><span>Image classification</span><span>OCR / ALPR</span></div>
+          </div>
+          <div class="card skill reveal">
+            <h3><i class="fa-solid fa-wand-magic-sparkles"></i> GenAI &amp; Agents</h3>
+            <div class="pills"><span>LLMs</span><span>Gemini API</span><span>LiteLLM</span><span>Prompt engineering</span><span>n8n agents</span><span>Agentforce</span></div>
+          </div>
+          <div class="card skill reveal">
+            <h3><i class="fa-solid fa-server"></i> Backend, Data &amp; Cloud</h3>
+            <div class="pills"><span>Flask</span><span>Node.js</span><span>React</span><span>REST APIs</span><span>PostgreSQL</span><span>MySQL</span><span>Pandas / NumPy</span><span>AWS EC2</span></div>
+          </div>
+          <div class="card skill reveal">
+            <h3><i class="fa-solid fa-screwdriver-wrench"></i> MLOps &amp; Tools</h3>
+            <div class="pills"><span>Git &amp; GitHub</span><span>GitHub Actions</span><span>Docker</span><span>MLflow</span><span>Prometheus / Grafana</span><span>Linux</span><span>Jupyter</span><span>Salesforce</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION + CERTS ============ -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">05 · Education</span>
+          <h2>Studies &amp; certifications</h2>
+        </div>
+        <div class="edu">
+          <article class="card edu__item edu__item--now reveal">
+            <div class="edu__head"><span class="tag tag--live">Current</span><span class="tl__date">Sep 2026 – Nov 2027</span></div>
+            <h3>MSc Artificial Intelligence</h3>
+            <p class="edu__school">National College of Ireland, Dublin · NFQ Level 9</p>
+            <p class="muted">Machine Learning · Foundations of AI · Engineering &amp; Evaluating AI · AI-Driven Decision Making · Intelligent Agents &amp; Process Automation · Programming for AI · Data Analytics for AI · Data Governance &amp; Ethics</p>
+          </article>
+          <article class="card edu__item reveal">
+            <div class="edu__head"><span class="tag">Graduated</span><span class="tl__date">Aug 2022 – Jul 2026</span></div>
+            <h3>BTech Computer Science &amp; Engineering (Hons, AI &amp; ML)</h3>
+            <p class="edu__school">Graphic Era Hill University, Dehradun · CGPA 8.01 / 10 (9.06 final semester)</p>
+            <p class="muted">AI &amp; ML (A+) · Advanced ML · Deep Learning · LLMs &amp; Generative AI · Applied Data Science · Computer Networks (A+) · Compiler Design · Software Engineering (A+). First year at VIIT Pune.</p>
+          </article>
+        </div>
+
+        <h3 class="subhead reveal">Certifications</h3>
+        <ul class="certs">
+          <li class="cert reveal"><i class="fa-brands fa-google"></i><div><b>Professional Machine Learning Engineer</b><span>Google Cloud · 2024</span></div></li>
+          <li class="cert reveal"><i class="fa-solid fa-microchip"></i><div><b>AI Infrastructure &amp; Operations Fundamentals</b><span>NVIDIA · 2024</span></div></li>
+          <li class="cert reveal"><i class="fa-brands fa-aws"></i><div><b>Cloud Practitioner Essentials &amp; Cloud Quest</b><span>AWS · 2025</span></div></li>
+          <li class="cert reveal"><i class="fa-brands fa-salesforce"></i><div><b>Trailhead Ranger · 19 superbadges</b><span>Salesforce · 2025</span></div></li>
+          <li class="cert reveal"><i class="fa-solid fa-comments"></i><div><b>Prompt Engineering for ChatGPT</b><span>Vanderbilt University · 2024</span></div></li>
+          <li class="cert reveal"><i class="fa-brands fa-google"></i><div><b>Google AI Essentials</b><span>Google · 2024</span></div></li>
+          <li class="cert reveal"><i class="fa-solid fa-robot"></i><div><b>Artificial Intelligence Fundamentals</b><span>IBM SkillsBuild · 2024</span></div></li>
+          <li class="cert reveal"><i class="fa-brands fa-java"></i><div><b>Object-Oriented Programming with Java</b><span>Coursera · 2024</span></div></li>
+        </ul>
+
+        <h3 class="subhead reveal">Achievements</h3>
+        <ul class="achievements reveal">
+          <li><i class="fa-solid fa-trophy"></i> Participant, Google Developer Groups on Campus Solution Challenge 2025 (Hack2skill)</li>
+          <li><i class="fa-solid fa-pen-to-square"></i> Write about AI &amp; computer vision for 8K+ followers on LinkedIn</li>
+          <li><i class="fa-solid fa-basketball"></i> Third place, basketball — VIIT Annual Sports 2022–23</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROFILES ============ -->
+    <section class="section section--alt" id="profiles">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">06 · Profiles</span>
+          <h2>Find me around the web</h2>
+        </div>
+        <div class="profiles">
+          <article class="card lc reveal">
+            <div class="lc__head">
+              <span class="si si--leetcode" aria-hidden="true"></span>
+              <div><h3>LeetCode</h3><p class="muted">@KaranRay1 · mostly C++</p></div>
+              <a class="btn btn--sm btn--ghost" href="https://leetcode.com/u/KaranRay1/" target="_blank" rel="noopener">Visit</a>
+            </div>
+            <div class="lc__body">
+              <div class="ring" style="--p: 0.66" aria-label="202 problems solved">
+                <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="ring__bg" /><circle cx="60" cy="60" r="52" class="ring__fg" /></svg>
+                <div class="ring__label"><b>202</b><span>solved</span></div>
+              </div>
+              <ul class="lc__bars">
+                <li><span>Easy</span><div class="bar"><i style="--w: 30%; --c: var(--easy)"></i></div><b>61</b></li>
+                <li><span>Medium</span><div class="bar"><i style="--w: 59%; --c: var(--med)"></i></div><b>119</b></li>
+                <li><span>Hard</span><div class="bar"><i style="--w: 11%; --c: var(--hard)"></i></div><b>22</b></li>
+              </ul>
+            </div>
+          </article>
+          <div class="profile-links" data-socials="cards"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div class="contact__intro reveal">
+          <span class="eyebrow">07 · Contact</span>
+          <h2>Let's build something.</h2>
+          <p class="lead">Hiring for an internship, a graduate role or a part-time position, or just want to talk AI? My inbox is open.</p>
+          <ul class="contact__list">
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:karanray260902@gmail.com">karanray260902@gmail.com</a><button class="copy" data-copy="karanray260902@gmail.com" aria-label="Copy email"><i class="fa-regular fa-copy"></i></button></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+353892682637">+353 89 268 2637</a></li>
+            <li><i class="fa-solid fa-location-dot"></i><span>Dublin 1, Ireland</span></li>
+          </ul>
+        </div>
+        <form class="card form reveal" id="contactForm">
+          <label>Your name<input name="name" required autocomplete="name" /></label>
+          <label>Your email<input name="email" type="email" required autocomplete="email" /></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn--primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+          <p class="muted small">Opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Karan Ray · Built from scratch with HTML, CSS &amp; JS</p>
+      <ul class="socials socials--sm" data-socials="footer"></ul>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
